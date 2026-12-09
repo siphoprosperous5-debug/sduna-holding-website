@@ -39,11 +39,12 @@ section{padding:78px 0}.section-head{max-width:650px;margin-bottom:34px}.section
 .about-panel{border-radius:20px;padding:32px;background:#151d2d;color:#fff;min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
 .about-panel .big{font-size:38px;font-weight:800;line-height:1.1;letter-spacing:-.04em}.about-panel p{color:#cbd5e1;margin:12px 0 0}
 .checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.check{font-size:14px;color:#475569;display:flex;gap:9px;align-items:flex-start}.check b{color:var(--green)}
+.leadership{background:#f7f8fa}.leader-card{display:grid;grid-template-columns:minmax(220px,.72fr) 1.28fr;gap:38px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 10px 35px #0f172a0a}.leader-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border-radius:16px;background:#e5e7eb;display:block}.leader-copy h3{font-size:30px;line-height:1.15;letter-spacing:-.03em;margin:10px 0 5px}.leader-title{color:var(--red);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase}.leader-copy p{color:#526174;margin:14px 0}.leader-meta{display:flex;gap:10px;flex-wrap:wrap;margin:17px 0}.leader-meta span{background:#fff0f1;color:#8f1721;border-radius:30px;padding:7px 11px;font-size:12px;font-weight:700}.education{border-top:1px solid var(--line);padding-top:15px;margin-top:18px;font-size:14px}.education strong{color:var(--ink)}
 .contact{background:#fff7f7}.contact-grid{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.contact h2{font-size:36px;line-height:1.15;margin:0 0 10px}.contact p{margin:0;color:var(--muted)}
 footer{background:#111827;color:#cbd5e1;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot strong{color:white}
 .float{position:fixed;right:20px;bottom:20px;z-index:8;box-shadow:0 8px 24px #0003;border-radius:50px}
-@media(max-width:800px){nav{display:none}.hero{padding:62px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:280px}.cards{grid-template-columns:1fr 1fr}.about-grid{gap:25px}}
-@media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.cards{grid-template-columns:1fr}.trust-row{display:grid;grid-template-columns:1fr 1fr}.hero p{font-size:16px}.contact h2{font-size:30px}.float{right:12px;bottom:12px}}
+@media(max-width:800px){nav{display:none}.hero{padding:62px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:280px}.cards{grid-template-columns:1fr 1fr}.about-grid{gap:25px}.leader-card{grid-template-columns:1fr;gap:22px}.leader-photo{max-width:420px;max-height:480px;margin:auto}}
+@media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.cards{grid-template-columns:1fr}.trust-row{display:grid;grid-template-columns:1fr 1fr}.hero p{font-size:16px}.contact h2{font-size:30px}.float{right:12px;bottom:12px}.leader-card{padding:17px}.leader-copy h3{font-size:26px}}
 </style>
 </head>
 <body>
@@ -52,7 +53,7 @@ footer{background:#111827;color:#cbd5e1;padding:30px 0;font-size:13px}.foot{disp
     <span class="logo"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M7 28 32 8l25 20" stroke="#b51f2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 27v29h34V27" fill="#b51f2b"/><path d="M25 35h6v7h-6zm10 0h6v7h-6zm-10 11h6v10h-6zm10 0h6v10h-6z" fill="white"/></svg></span>
     <span>SDUNA HOLDINGS<small>SIMPLICITY IS OUR DNA</small></span>
   </a>
-  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a></nav>
   <a class="btn" href="https://wa.me/27713591973?text=Hello%20SDUNA%20HOLDINGS%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.">WhatsApp us</a>
 </div></header>
 <main id="home">
@@ -80,6 +81,20 @@ footer{background:#111827;color:#cbd5e1;padding:30px 0;font-size:13px}.foot{disp
   <div class="about-panel"><div><span class="eyebrow" style="color:#ffb7bd">Our approach</span><div class="big">Simplicity is our DNA.</div><p>Technology should make work easier, not more complicated.</p></div><div style="font-size:12px;color:#cbd5e1;letter-spacing:.12em">SDUNA HOLDINGS</div></div>
   <div><span class="eyebrow">About SDUNA</span><div class="section-head" style="margin:10px 0 0"><h2>Dependable support, without the complexity.</h2><p>SDUNA HOLDINGS is building a practical IT and networking service focused on helping homes and small businesses get dependable technology support. Every engagement starts with understanding the requirement and recommending a sensible solution.</p></div>
   <div class="checks"><div class="check"><b>✓</b><span>Solutions matched to your needs</span></div><div class="check"><b>✓</b><span>Clear, straightforward communication</span></div><div class="check"><b>✓</b><span>Professional, careful delivery</span></div><div class="check"><b>✓</b><span>Support with a human touch</span></div></div></div>
+</div></section>
+<section class="leadership" id="leadership"><div class="wrap">
+  <div class="section-head"><span class="eyebrow">Leadership</span><h2>Experience with a practical vision.</h2><p>Meet the person leading SDUNA HOLDINGS.</p></div>
+  <article class="leader-card">
+    <img class="leader-photo" src="sipho-ndhlovu.webp" alt="Sipho Ndhlovu, Founder and Managing Director of SDUNA HOLDINGS" loading="lazy" width="720" height="900">
+    <div class="leader-copy">
+      <span class="leader-title">Founder &amp; Managing Director</span>
+      <h3>Sipho Ndhlovu</h3>
+      <p>Sipho brings more than nine years of experience in information technology, with a focus on enterprise networking, network security, infrastructure deployments and IT operations. His experience includes Fortinet security solutions, SD-WAN, enterprise networking, Aruba infrastructure and technology deployments across multiple African markets.</p>
+      <p>He leads SDUNA HOLDINGS with a commitment to practical solutions, dependable service and helping businesses use technology with confidence.</p>
+      <div class="leader-meta"><span>9+ years in IT</span><span>Network &amp; Security</span><span>Infrastructure</span></div>
+      <div class="education"><strong>Education</strong><br>Postgraduate Diploma in Information Technology Management, MANCOSA — in progress.</div>
+    </div>
+  </article>
 </div></section>
 <section class="contact" id="contact"><div class="wrap contact-grid"><div><span class="eyebrow">Start a conversation</span><h2>Let’s talk about your IT needs.</h2><p>Tell us what you need help with. We’ll discuss the requirement and the next practical step.</p></div><a class="btn" href="https://wa.me/27713591973?text=Hello%20SDUNA%20HOLDINGS%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.">Chat on WhatsApp ↗</a></div></section>
 </main>
