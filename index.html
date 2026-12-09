@@ -96,6 +96,17 @@
       transition: transform .2s, box-shadow .2s, border-color .2s;
     }
     .division:hover { transform: translateY(-4px); border-color: #d5a0a4; box-shadow: var(--shadow); }
+    .division-link { display: block; color: inherit; text-decoration: none; }
+    .division-link:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; border-radius: 14px; }
+    .division-image { display: block; width: 100%; height: 185px; object-fit: cover; border-radius: 10px; margin: 0 0 20px; }
+    .division-action { display: inline-flex; margin-top: 17px; color: var(--red); font-size: 12px; font-weight: 900; }
+    .service-detail { display: grid; grid-template-columns: .9fr 1.1fr; gap: 34px; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 105px; }
+    .service-detail:last-child { border-bottom: 0; }
+    .service-detail img { width: 100%; height: 260px; object-fit: cover; border-radius: 14px; box-shadow: var(--shadow); }
+    .service-detail h3 { margin: 8px 0 10px; color: var(--navy); font-size: 24px; }
+    .service-detail p { margin: 0; color: var(--muted); font-size: 14px; }
+    .service-detail .service-label { color: var(--red); font-size: 10px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; }
+    @media (max-width: 760px) { .service-detail { grid-template-columns: 1fr; gap: 18px; } .service-detail img { height: 210px; } }
     .division-number { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: var(--red); background: #f8e9eb; font-size: 12px; font-weight: 900; }
     .division h3 { margin: 19px 0 9px; color: var(--navy); font-size: 20px; }
     .division p { margin: 0; color: var(--muted); font-size: 14px; }
@@ -203,32 +214,62 @@
           <p class="lead">A growing portfolio of service areas under one group identity. Each division reflects an area of focus as the business develops.</p>
         </div>
         <div class="division-grid">
-          <article class="division">
+          <a class="division division-link" href="#technology-detail" aria-label="Explore Technology and Infrastructure services">
+            <img class="division-image" src="technology.jpg" alt="Network racks, cabling and IT infrastructure">
             <span class="division-number">01</span>
             <h3>Technology &amp; Infrastructure</h3>
             <p>Network infrastructure, cybersecurity, IT consulting and technology deployment support for organisations seeking dependable, well-planned environments.</p>
-            <span class="tag">Technology services</span>
-          </article>
-          <article class="division">
+            <span class="division-action">Explore technology services →</span>
+          </a>
+          <a class="division division-link" href="#digital-detail" aria-label="Explore Digital Solutions services">
+            <img class="division-image" src="digital-solutions.jpg" alt="Laptop displaying a digital business analytics dashboard">
             <span class="division-number">02</span>
             <h3>Digital Solutions</h3>
             <p>Website design and development, digital presence support and practical digital solutions that help businesses communicate and operate more effectively.</p>
-            <span class="tag">Digital services</span>
-          </article>
-          <article class="division">
+            <span class="division-action">Explore digital solutions →</span>
+          </a>
+          <a class="division division-link" href="#events-detail" aria-label="Explore Events and Hospitality Support services">
+            <img class="division-image" src="events.jpg" alt="Elegant event venue prepared for a function">
             <span class="division-number">03</span>
             <h3>Events &amp; Hospitality Support</h3>
             <p>Event ushering, guest guidance, event coordination assistance and post-event support designed to help create organised, welcoming experiences.</p>
-            <span class="tag">Event support</span>
-          </article>
-          <article class="division">
+            <span class="division-action">Explore event support →</span>
+          </a>
+          <a class="division division-link" href="#cleaning-detail" aria-label="Explore Cleaning and Facilities services">
+            <img class="division-image" src="cleaning.jpg" alt="Commercial cleaning trolley and wet floor safety sign">
             <span class="division-number">04</span>
             <h3>Cleaning &amp; Facilities Services</h3>
             <p>Cleaning and facilities support for residential, commercial and post-event environments, with a focus on care, presentation and dependable service.</p>
-            <span class="tag">Facilities services</span>
-          </article>
+            <span class="division-action">Explore cleaning services →</span>
+          </a>
         </div>
         <p class="note">Our divisions represent the group's areas of focus and development. Service availability is subject to project scope and operational readiness.</p>
+      </div>
+    </section>
+
+    <section class="section" id="service-details">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Explore a division</div>
+          <h2>What our services mean</h2>
+          <p class="lead">A closer look at the kinds of work represented by each area of the SDUNA HOLDINGS portfolio.</p>
+        </div>
+        <div class="service-detail" id="technology-detail">
+          <img src="technology.jpg" alt="Network infrastructure equipment and structured cabling">
+          <div><div class="service-label">01 · Technology &amp; Infrastructure</div><h3>Connecting and protecting business environments.</h3><p>Examples include network design and deployment, structured connectivity, firewall and cybersecurity support, Wi-Fi infrastructure, network troubleshooting and IT infrastructure consulting.</p></div>
+        </div>
+        <div class="service-detail" id="digital-detail">
+          <img src="digital-solutions.jpg" alt="Digital analytics dashboard on a laptop">
+          <div><div class="service-label">02 · Digital Solutions</div><h3>Helping businesses show up and work smarter online.</h3><p>Examples include business websites, website updates, digital content and online presence support, workflow digitisation and practical reporting or dashboard solutions.</p></div>
+        </div>
+        <div class="service-detail" id="events-detail">
+          <img src="events.jpg" alt="Prepared venue for a corporate or private event">
+          <div><div class="service-label">03 · Events &amp; Hospitality Support</div><h3>Helping events run smoothly and guests feel welcome.</h3><p>Examples include ushering, guest registration and direction, welcoming attendees, event-floor assistance, coordination support and post-event pack-down or cleaning coordination.</p></div>
+        </div>
+        <div class="service-detail" id="cleaning-detail">
+          <img src="cleaning.jpg" alt="Commercial cleaning equipment in a modern facility">
+          <div><div class="service-label">04 · Cleaning &amp; Facilities Services</div><h3>Keeping spaces clean, presentable and ready to use.</h3><p>Examples include office and commercial cleaning, residential cleaning, post-event clean-ups and general facilities support, subject to the agreed scope of work.</p></div>
+        </div>
       </div>
     </section>
 
