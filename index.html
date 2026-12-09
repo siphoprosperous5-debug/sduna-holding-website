@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SDUNA HOLDINGS provides practical networking, Wi-Fi, IT support and connectivity solutions for homes and small businesses in South Africa.">
+<meta name="theme-color" content="#111827">
+<title>SDUNA HOLDINGS | Simplicity is our DNA</title>
+<style>
+:root{--ink:#111827;--muted:#64748b;--red:#b51f2b;--red-dark:#8f1721;--paper:#f7f8fa;--white:#fff;--line:#e5e7eb;--green:#16865b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.15em;font-weight:600}
+.logo{width:43px;height:43px;display:grid;place-items:center;background:#fff;border:2px solid #f0d5d8;border-radius:13px}.logo svg{width:30px;height:30px}
+nav{display:flex;gap:25px;font-size:14px;color:#475569}nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:9px;background:var(--red);color:white;font-weight:700;font-size:14px;border:1px solid var(--red);transition:.2s}
+.btn:hover{background:var(--red-dark);transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--ink);border-color:#cbd5e1}
+.hero{background:radial-gradient(circle at 85% 20%,#fee9eb 0,transparent 31%),linear-gradient(135deg,#fff 0%,#f8fafc 65%,#fff 100%);padding:92px 0 86px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--red);font-weight:800;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,66px);line-height:1.06;letter-spacing:-.045em;margin:18px 0 20px;max-width:680px}
+.hero p{font-size:18px;color:#526174;max-width:590px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{min-height:350px;border-radius:24px;background:linear-gradient(145deg,#151d2d,#273449);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 24px 60px #0f172a26}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;width:330px;height:330px}.hero-art:after{width:470px;height:470px}
+.network-icon{position:relative;z-index:1;width:190px;height:190px;border-radius:36px;background:#fff;display:grid;place-items:center;box-shadow:0 15px 45px #0005}
+.network-icon svg{width:130px;height:130px}
+.art-tag{position:absolute;z-index:2;background:#fff;color:#273449;padding:10px 14px;border-radius:10px;font-size:12px;font-weight:800;box-shadow:0 8px 24px #0003}
+.tag-one{top:45px;left:25px}.tag-two{right:22px;bottom:45px}
+.trust{padding:22px 0;border-bottom:1px solid var(--line);color:#64748b;font-size:13px}
+.trust-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.trust strong{color:var(--ink)}
+section{padding:78px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.035em;line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;min-height:220px;box-shadow:0 5px 20px #0f172a08}
+.card-icon{width:46px;height:46px;border-radius:12px;background:#fff0f1;color:var(--red);display:grid;place-items:center;margin-bottom:17px}
+.card-icon svg{width:24px;height:24px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center}
+.about-panel{border-radius:20px;padding:32px;background:#151d2d;color:#fff;min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
+.about-panel .big{font-size:38px;font-weight:800;line-height:1.1;letter-spacing:-.04em}.about-panel p{color:#cbd5e1;margin:12px 0 0}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.check{font-size:14px;color:#475569;display:flex;gap:9px;align-items:flex-start}.check b{color:var(--green)}
+.contact{background:#fff7f7}.contact-grid{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.contact h2{font-size:36px;line-height:1.15;margin:0 0 10px}.contact p{margin:0;color:var(--muted)}
+footer{background:#111827;color:#cbd5e1;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot strong{color:white}
+.float{position:fixed;right:20px;bottom:20px;z-index:8;box-shadow:0 8px 24px #0003;border-radius:50px}
+@media(max-width:800px){nav{display:none}.hero{padding:62px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:280px}.cards{grid-template-columns:1fr 1fr}.about-grid{gap:25px}}
+@media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.cards{grid-template-columns:1fr}.trust-row{display:grid;grid-template-columns:1fr 1fr}.hero p{font-size:16px}.contact h2{font-size:30px}.float{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home" aria-label="SDUNA HOLDINGS home">
+    <span class="logo"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M7 28 32 8l25 20" stroke="#b51f2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 27v29h34V27" fill="#b51f2b"/><path d="M25 35h6v7h-6zm10 0h6v7h-6zm-10 11h6v10h-6zm10 0h6v10h-6z" fill="white"/></svg></span>
+    <span>SDUNA HOLDINGS<small>SIMPLICITY IS OUR DNA</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="https://wa.me/27713591973?text=Hello%20SDUNA%20HOLDINGS%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.">WhatsApp us</a>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+  <div><span class="eyebrow">Networking · Infrastructure · IT support</span>
+    <h1>Connecting your business to what’s next.</h1>
+    <p>Practical networking and IT support for homes and growing businesses. We help make your connectivity simpler, more reliable and easier to manage.</p>
+    <div class="actions"><a class="btn" href="https://wa.me/27713591973?text=Hello%20SDUNA%20HOLDINGS%2C%20I%20would%20like%20to%20discuss%20an%20IT%20requirement.">Request a quote ↗</a><a class="btn outline" href="#services">Explore services</a></div>
+  </div>
+  <div class="hero-art" aria-label="Network technology illustration"><span class="art-tag tag-one">BUSINESS WI-FI</span><div class="network-icon"><svg viewBox="0 0 160 160" fill="none"><path d="M24 55c31-27 81-27 112 0M42 75c21-18 55-18 76 0M61 95c11-9 27-9 38 0" stroke="#b51f2b" stroke-width="9" stroke-linecap="round"/><circle cx="80" cy="119" r="8" fill="#b51f2b"/><path d="M80 10v18M10 80h18M132 80h18M31 31l13 13M129 31l-13 13" stroke="#b51f2b" stroke-width="5" stroke-linecap="round"/></svg></div><span class="art-tag tag-two">CONNECTED. SECURE. SUPPORTED.</span></div>
+</div></section>
+<div class="trust"><div class="wrap trust-row"><span><strong>Practical solutions</strong> for real business needs</span><span><strong>Clear communication</strong> from enquiry to delivery</span><span><strong>South Africa</strong> · Enquiries welcome</span></div></div>
+<section class="services" id="services"><div class="wrap">
+  <div class="section-head"><span class="eyebrow">What we do</span><h2>Technology that works for your business.</h2><p>Focused support for the connectivity and infrastructure that keep your day moving.</p></div>
+  <div class="cards">
+    <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 9a11 11 0 0 1 14 0M8 12a6 6 0 0 1 8 0m-5 4a2 2 0 0 1 2 0"/><path d="M12 20h.01"/></svg></div><h3>Networking & Wi-Fi</h3><p>Wi-Fi setup, coverage troubleshooting, small-office networks and connectivity support.</p></article>
+    <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Network Security</h3><p>Firewall configuration assistance, secure connectivity and VPN support, subject to assessment.</p></article>
+    <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01M11 7h8M11 17h8"/></svg></div><h3>IT Infrastructure</h3><p>Network planning, device setup, structured connectivity and small-business infrastructure.</p></article>
+    <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-2v-7h4M4 13v5a2 2 0 0 0 2 2h2v-7H4Z"/></svg></div><h3>IT Support</h3><p>Technical troubleshooting and assistance to help reduce everyday technology disruptions.</p></article>
+    <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 9h10M7 13h6"/></svg></div><h3>Internet & Devices</h3><p>Router setup, printer connectivity and support for common office devices.</p></article>
+    <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9Z"/><path d="M9 21v-7h6v7"/></svg></div><h3>Home & Small Business</h3><p>Right-sized technology help for home offices, shops and growing local businesses.</p></article>
+  </div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+  <div class="about-panel"><div><span class="eyebrow" style="color:#ffb7bd">Our approach</span><div class="big">Simplicity is our DNA.</div><p>Technology should make work easier, not more complicated.</p></div><div style="font-size:12px;color:#cbd5e1;letter-spacing:.12em">SDUNA HOLDINGS</div></div>
+  <div><span class="eyebrow">About SDUNA</span><div class="section-head" style="margin:10px 0 0"><h2>Dependable support, without the complexity.</h2><p>SDUNA HOLDINGS is building a practical IT and networking service focused on helping homes and small businesses get dependable technology support. Every engagement starts with understanding the requirement and recommending a sensible solution.</p></div>
+  <div class="checks"><div class="check"><b>✓</b><span>Solutions matched to your needs</span></div><div class="check"><b>✓</b><span>Clear, straightforward communication</span></div><div class="check"><b>✓</b><span>Professional, careful delivery</span></div><div class="check"><b>✓</b><span>Support with a human touch</span></div></div></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><span class="eyebrow">Start a conversation</span><h2>Let’s talk about your IT needs.</h2><p>Tell us what you need help with. We’ll discuss the requirement and the next practical step.</p></div><a class="btn" href="https://wa.me/27713591973?text=Hello%20SDUNA%20HOLDINGS%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.">Chat on WhatsApp ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><span><strong>SDUNA HOLDINGS</strong> · Simplicity is our DNA.</span><span>WhatsApp: <a href="https://wa.me/27713591973">071 359 1973</a></span><span>© <span id="year">2026</span> SDUNA HOLDINGS</span></div></footer>
+<a class="btn float" href="https://wa.me/27713591973?text=Hello%20SDUNA%20HOLDINGS%2C%20I%20need%20assistance." aria-label="Chat with SDUNA HOLDINGS on WhatsApp">WhatsApp ↗</a>
+</body></html>
